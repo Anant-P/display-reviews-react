@@ -1,0 +1,49 @@
+/* Write your code here */
+* {
+  padding: 0;
+  margin: 0;
+}
+.container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/reviews-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+}
+h1 {
+  text-align: center;
+  padding: 36px 16px 16px 16px;
+}
+.avtar-container {
+  display: flex;
+  justify-content: center;
+}
+img {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  margin: 16px;
+}
+.arrow-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  color: #ffffff;
+}
+.arrow {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+button{
+  padding: 0;
+  border: none;
+  background-color: transparent;
+}
+.username {
+  color: #ffffff;
+}
+p {
+  color: #171f46;
+  margin: 16px;
+  text-align: center;
+}
